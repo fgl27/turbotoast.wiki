@@ -36,7 +36,7 @@ App
 
 Port
 ===========================================
-**[[APP] [XT1069] [XT1025] [XT1523] TV App for any ROM [4.4.4 and 5.x.x] [v 1.0.6]](http://forum.xda-developers.com/moto-g-2014/themes-apps/app-tv-app-rom-1-0-0-t3066634)**
+**[APP XT1069 XT1025 XT1523 TV App for any Custom ROM ](http://forum.xda-developers.com/moto-g-2014/themes-apps/app-tv-app-rom-1-0-0-t3066634)**
 
 
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=profile&uid=24052804347793392)**
