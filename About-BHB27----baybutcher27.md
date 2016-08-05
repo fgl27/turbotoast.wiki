@@ -20,7 +20,7 @@ Kernel
 ===========================================
 TWRP
 ===========================================
-**[OFFICIAL TWRP 2.8.7.0 for quark](http://forum.xda-developers.com/droid-turbo/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308)**
+**[OFFICIAL TWRP Recovery for Quark](http://forum.xda-developers.com/droid-turbo/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308)**
 
 ===========================================
 
@@ -39,7 +39,7 @@ Port
 **[APP XT1069 XT1025 XT1523 TV App for any Custom ROM ](http://forum.xda-developers.com/moto-g-2014/themes-apps/app-tv-app-rom-1-0-0-t3066634)**
 
 
-Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=profile&uid=24052804347793392)**
+Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=files&flid=37191)**
 ===========================================
 
 I did this projects because I like android and code related.
