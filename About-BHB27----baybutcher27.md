@@ -3,7 +3,7 @@
 AKA - **[BHB27](https://github.com/bhb27)**
 ===========================================
 
-Android Developer This are some of my Work:
+A Android enthusiastic This are some of my Work:
 
 ![MAXX](https://dl.dropboxusercontent.com/u/281742759/maxx/destaque-superior.png "MAXX")
 
@@ -42,5 +42,4 @@ Port
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=files&flid=37191)**
 ===========================================
 
-I did this projects because I like android and code related.
-===========================================
+I start this projects because I like android and code related there is no profit involving it, all my github work is open source enjoy.
