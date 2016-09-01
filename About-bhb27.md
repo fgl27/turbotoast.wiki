@@ -1,6 +1,5 @@
-**[baybutcher27](http://forum.xda-developers.com/member.php?u=5747496)**
-===========================================
-AKA - **[BHB27](https://github.com/bhb27)**
+**[@bhb27 XDA](http://forum.xda-developers.com/member.php?u=5747496)**
+
 ===========================================
 
 A Android enthusiastic This are some of my Work:
