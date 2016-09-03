@@ -41,4 +41,4 @@ Port
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=files&flid=37191)**
 ===========================================
 
-I start this projects because I like android and code related there is no profit involving it, all my github work is open source enjoy.
+I start this projects because I like android code related there is no profit involving my work on git of course besides the profit of knowledge while having fun and enjoyment on make new things and or achieving goals, all my github work is open source enjoy.
