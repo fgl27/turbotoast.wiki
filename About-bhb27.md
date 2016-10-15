@@ -25,9 +25,11 @@ TWRP
 
 App
 ===========================================
-**[BHB27-Kernel Adiutor Mod](https://github.com/bhb27/KA27/wiki)**
+**[BHB27 - Kernel Adiutor Mod app](https://github.com/bhb27/KA27/wiki)**
 
-**[Turbo Toast app](http://forum.xda-developers.com/moto-maxx/development/app-turbo-toast-t3427981)**
+**[Turbo Toast app](https://github.com/bhb27/turbotoast)**
+
+**[iSu app](https://github.com/bhb27/isu)**
 
 ===========================================
 
@@ -37,8 +39,11 @@ Port
 ===========================================
 **[APP XT1069 XT1025 XT1523 TV App for any Custom ROM ](http://forum.xda-developers.com/moto-g-2014/themes-apps/app-tv-app-rom-1-0-0-t3066634)**
 
+Scripts
+===========================================
+**[Productive is a Key factor in everyday life... Collection of .sh Scripts and etc files to help any Linux user](https://github.com/bhb27/scripts)
 
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=files&flid=37191)**
 ===========================================
 
-I start this projects because I like android code related there is no profit involving my work on git of course besides the profit of knowledge while having fun and enjoyment on make new things and or achieving goals, all my github work is open source enjoy.
+I start this projects because I like android code related there is no profit involving my work on git, of course besides the profit of knowledge while having fun and enjoyment in making new things and or achieving goals, all my github work is open source enjoy.
