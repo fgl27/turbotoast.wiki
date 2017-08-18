@@ -15,9 +15,10 @@ ROM
 
 **[Resurrection Remix android 6.0.1 for Quark](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232)**
 
-**[Crdroid android 7.x for Quark](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257)**
+**[Resurrection Remix android 7.x.x for Quark](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)**
 
-**[Resurrection Remix 7.x for Quark](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)**
+**[Crdroid android 7.x.x for Quark](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257)**
+
 
 Kernel
 ===========================================
