@@ -6,7 +6,7 @@
 A **Android** enthusiastic.
 This are some of android related Work:
 
-![Moto MAXX aka Quark](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/destaque-superior.png "MAXX")
+![Moto MAXX aka Quark](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/destaque-superior.png "Moto MAXX aka Quark")
 ===========================================
 
 ROM
@@ -42,13 +42,12 @@ App
 **[iSu app](https://github.com/bhb27/isu)**
 
 
-![Moto G](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/motorola-mogo-g-last-stock.jpg "G")
+![Moto G](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/motorola-mogo-g-last-stock.jpg "Moto G")
 ===========================================
 
 Port
 ===========================================
 **[APP XT1069 XT1025 XT1523 TV App for any Custom ROM ](http://forum.xda-developers.com/moto-g-2014/themes-apps/app-tv-app-rom-1-0-0-t3066634)**
-
 
 
 Scripts
