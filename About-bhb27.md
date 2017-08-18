@@ -6,7 +6,7 @@
 A **Android** enthusiastic.
 This are some of android related Work:
 
-![Moto MAXX aka Quark](https://dl.dropboxusercontent.com/u/281742759/maxx/destaque-superior.png "MAXX")
+![Moto MAXX aka Quark](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/destaque-superior.png "MAXX")
 ===========================================
 
 ROM
@@ -42,7 +42,7 @@ App
 **[iSu app](https://github.com/bhb27/isu)**
 
 
-![Moto G](https://dl.dropboxusercontent.com/u/281742759/maxx/motorola-mogo-g-last-stock.jpg "G")
+![Moto G](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/motorola-mogo-g-last-stock.jpg "G")
 ===========================================
 
 Port
