@@ -26,6 +26,9 @@ TWRP
 ===========================================
 **[OFFICIAL TWRP Recovery for Quark](http://forum.xda-developers.com/droid-turbo/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308)**
 
+MultiROM_TWRP
+===========================================
+**[ MultiROM_TWRP for Quark](https://forum.xda-developers.com/moto-maxx/orig-development/tools-multiromtwrp-t3658605/)**
 
 App
 ===========================================
