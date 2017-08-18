@@ -2,7 +2,6 @@
 
 [![XDA_Labs](https://img.xda-cdn.com/OAdJTNoR44YHvpeF_lTSqby6HDQ=/https%3A%2F%2Fimg.xda-cdn.com%2FoshFRo1rSEHTP5__wCXMO3e3u-I%3D%2Fhttp%253A%252F%252Fimgs.xda-labs.com%252F0621sigs%252Flarge%252Fcontributor.png)](http://goo.gl/Tc1eaV)
 
-===========================================
 
 A **Android** enthusiastic.
 This are some of android related Work:
@@ -21,12 +20,11 @@ Kernel
 ===========================================
 **[BHB27-Kernel for quark](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526)**
 
-===========================================
+
 TWRP
 ===========================================
 **[OFFICIAL TWRP Recovery for Quark](http://forum.xda-developers.com/droid-turbo/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308)**
 
-===========================================
 
 App
 ===========================================
@@ -36,17 +34,15 @@ App
 
 **[iSu app](https://github.com/bhb27/isu)**
 
-===========================================
 
 ![G](https://dl.dropboxusercontent.com/u/281742759/maxx/motorola-mogo-g-last-stock.jpg "G")
 
 Port
 ===========================================
 **[APP XT1069 XT1025 XT1523 TV App for any Custom ROM ](http://forum.xda-developers.com/moto-g-2014/themes-apps/app-tv-app-rom-1-0-0-t3066634)**
-===========================================
-===========================================
-===========================================
-===========================================
+
+
+
 Scripts
 ===========================================
 **[Productive is a Key factor in everyday life... Collection of .sh Scripts and etc files to help any Linux user](https://github.com/bhb27/scripts)**
