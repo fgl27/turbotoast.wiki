@@ -35,7 +35,7 @@ MultiROM_TWRP
 
 App
 ===========================================
-**[BHB27 - Kernel Adiutor Mod app](https://github.com/bhb27/KA27/wiki)**
+**[BHB27 - Kernel Adiutor Mod app(BHB27-Kernel complementary app)](https://github.com/bhb27/KA27/wiki)**
 
 **[Turbo Toast app](https://github.com/bhb27/turbotoast)**
 
