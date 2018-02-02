@@ -61,8 +61,9 @@ This are some of my Tizen related Work:
 This are some of my etc related Work:
 ===========================================
 
-
+ 
 ===========================================
+
 Scripts
 ===========================================
 **[Productive is a Key factor in everyday life... Collection of .sh Scripts and etc files to help any Linux user](https://github.com/bhb27/scripts)**
