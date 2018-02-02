@@ -61,8 +61,7 @@ This are some of my Tizen related Work:
 This are some of my etc related Work:
 ===========================================
 
- 
-===========================================
+#  
 
 Scripts
 ===========================================
