@@ -70,5 +70,3 @@ Scripts
 
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=profile&uid=24052804347793392)**
 ===========================================
-
-I start this projects because I like android code related there is no profit involving my work on git, of course besides the profit of knowledge while having fun and enjoyment in making new things and or achieving goals, all my github work is open source enjoy.
