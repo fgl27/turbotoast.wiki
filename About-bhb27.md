@@ -57,7 +57,7 @@ This are some of my Tizen related Work:
 ===========================================
 ![Twitch](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/twitchlogo.png)
 ===========================================
-**[Twitch app for Samsung Smart TV's 2016 and up models](https://github.com/bhb27/smarttv-twitch#all-screen-shots)**
+**[Twitch app for Samsung Smart TV's 2015 and up models](https://github.com/bhb27/smarttv-twitch#all-screen-shots)**
 
 #
 #
