@@ -66,7 +66,7 @@ This are some of my etc related Work:
 
 Scripts
 ===========================================
-**[Productive is a key factor in everyday life... So I have build a collection of .sh Scripts and related files to help(https://github.com/bhb27/scripts)**
+**[Productive is a key factor in everyday life... So I have build a collection of .sh Scripts and related files to help](https://github.com/bhb27/scripts)**
 
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=profile&uid=24052804347793392)**
 ===========================================
