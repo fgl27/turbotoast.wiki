@@ -1,12 +1,12 @@
-**[@bhb27 XDA](http://forum.xda-developers.com/member.php?u=5747496)**
+**[@fgl27 XDA](http://forum.xda-developers.com/member.php?u=5747496)**
 
 [![XDA_Labs](https://img.xda-cdn.com/OAdJTNoR44YHvpeF_lTSqby6HDQ=/https%3A%2F%2Fimg.xda-cdn.com%2FoshFRo1rSEHTP5__wCXMO3e3u-I%3D%2Fhttp%253A%252F%252Fimgs.xda-labs.com%252F0621sigs%252Flarge%252Fcontributor.png)](http://goo.gl/Tc1eaV)
 
-![Android](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/android-banner.jpg "Android")
+![Android](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/android-banner.jpg "Android")
 This are some of my android related Work:
 ===========================================
 
-![Moto MAXX aka Quark](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/destaque-superior.png "Moto MAXX aka Quark")
+![Moto MAXX aka Quark](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/destaque-superior.png "Moto MAXX aka Quark")
 ===========================================
 
 ROM
@@ -23,7 +23,7 @@ ROM
 
 Kernel
 ===========================================
-**[BHB27-Kernel for quark](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526)**
+**[fgl27-Kernel for quark](http://forum.xda-developers.com/moto-maxx/development/kernel-fgl27-kernel-t3207526)**
 
 
 TWRP
@@ -36,14 +36,14 @@ MultiROM_TWRP
 
 App
 ===========================================
-**[BHB27 - Kernel Adiutor Mod for quark app (BHB27-Kernel complementary app)](https://github.com/bhb27/KA27/wiki)**
+**[fgl27 - Kernel Adiutor Mod for quark app (fgl27-Kernel complementary app)](https://github.com/fgl27/KA27/wiki)**
 
-**[Turbo Toast app](https://github.com/bhb27/turbotoast)**
+**[Turbo Toast app](https://github.com/fgl27/turbotoast)**
 
-**[iSu app](https://github.com/bhb27/isu)**
+**[iSu app](https://github.com/fgl27/isu)**
 
 
-![Moto G](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/motorola-mogo-g-last-stock.jpg "Moto G")
+![Moto G](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/motorola-mogo-g-last-stock.jpg "Moto G")
 ===========================================
 
 Port
@@ -52,13 +52,13 @@ Port
 
 #
 #
-![Tizen](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/tizen.png)
+![Tizen](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/tizen.png)
 ===========================================
 This are some of my Tizen related Work:
 ===========================================
-![Twitch](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/twitchlogo.png)
+![Twitch](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/twitchlogo.png)
 ===========================================
-**[Twitch app for Samsung Smart TV's 2015 and up models](https://github.com/bhb27/smarttv-twitch#all-screen-shots)**
+**[Twitch app for Samsung Smart TV's 2015 and up models](https://github.com/fgl27/smarttv-twitch#all-screen-shots)**
 
 #
 #
@@ -67,7 +67,7 @@ This are some of my etc related Work:
 
 Scripts
 ===========================================
-**[Productive is a key factor in everyday life... So I have build a collection of .sh Scripts and related files to help](https://github.com/bhb27/scripts)**
+**[Productive is a key factor in everyday life... So I have build a collection of .sh Scripts and related files to help](https://github.com/fgl27/scripts)**
 
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=profile&uid=24052804347793392)**
 ===========================================
