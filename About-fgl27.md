@@ -23,7 +23,7 @@ ROM
 
 Kernel
 ===========================================
-**[fgl27-Kernel for quark](http://forum.xda-developers.com/moto-maxx/development/kernel-fgl27-kernel-t3207526)**
+**[BHB27-Kernel for quark](http://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526)**
 
 
 TWRP
