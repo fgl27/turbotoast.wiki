@@ -17,9 +17,11 @@ ROM
 
 **[Resurrection Remix android 7.x.x for Quark](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)**
 
-**[Crdroid android 7.x.x for Quark](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257)**
-
 **[Resurrection Remix android 8.x.x for Quark](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195)**
+
+**[Resurrection Remix android 9.x.x for Quark](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3893041)**
+
+**[Crdroid android 7.x.x for Quark](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257)**
 
 Kernel
 ===========================================
@@ -36,7 +38,7 @@ MultiROM_TWRP
 
 App
 ===========================================
-**[fgl27 - Kernel Adiutor Mod for quark app (fgl27-Kernel complementary app)](https://github.com/fgl27/KA27/wiki)**
+**[BHB27 - Kernel Adiutor Mod for quark app (BHB27-Kernel complementary app)](https://github.com/fgl27/KA27/wiki)**
 
 **[Turbo Toast app](https://github.com/fgl27/turbotoast)**
 
@@ -67,7 +69,7 @@ This are some of my etc related Work:
 
 Scripts
 ===========================================
-**[Productive is a key factor in everyday life... So I have build a collection of .sh Scripts and related files to help](https://github.com/fgl27/scripts)**
+**[Productive is a key factor in everyday life... So I have build a collection of .sh Scripts and related files to optimize my day to day repetitive activities](https://github.com/fgl27/scripts)**
 
 Check all my files on **[Android File Host](https://www.androidfilehost.com/?w=profile&uid=24052804347793392)**
 ===========================================
