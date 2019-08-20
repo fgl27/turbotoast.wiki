@@ -55,14 +55,12 @@ Port
 **[APP XT1069 XT1025 XT1523 TV App for any Custom ROM ](http://forum.xda-developers.com/moto-g-2014/themes-apps/app-tv-app-rom-1-0-0-t3066634)**
 
 #
-#
 ![Tizen](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/tizen.png)
 ===========================================
 This are some of my Tizen related Work:
 ===========================================
 **[Twitch app for Samsung Smart TV's 2015 and up models](https://github.com/fgl27/smarttv-twitch#how-the-application-looks)**
 
-#
 #
 This are some of my etc related Work:
 ===========================================
