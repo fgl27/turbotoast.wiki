@@ -60,8 +60,6 @@ Port
 ===========================================
 This are some of my Tizen related Work:
 ===========================================
-![Twitch](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/twitchlogo.png)
-===========================================
 **[Twitch app for Samsung Smart TV's 2015 and up models](https://github.com/fgl27/smarttv-twitch#how-the-application-looks)**
 
 #
