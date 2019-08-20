@@ -44,6 +44,8 @@ App
 
 **[iSu app](https://github.com/fgl27/isu)**
 
+**[SmartTwitchTV app](https://github.com/fgl27/SmartTwitchTV)**
+
 
 ![Moto G](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/motorola-mogo-g-last-stock.jpg "Moto G")
 ===========================================
